@@ -1,16 +1,31 @@
-## Hi there 👋
+<p align="center">
+  <a href="https://vorzus.github.io/portafolio/"><img src="./banner.svg" width="100%" alt="VORZUS · Building the future · AI, software and automation"></a>
+</p>
 
-<!--
-**VORZUS/VORZUS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I’m Johnny Navarrete.</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  Computer Science student at Universidad Politécnica Salesiana<br>
+  Building software, AI tools and games in Guayaquil, Ecuador.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://vorzus.github.io/portafolio/"><strong>Explore my portfolio ↗</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://vorzus.me/">vorzus.me ↗</a>
+</p>
+
+## Selected work
+
+**[Campus Inteligente ↗](https://vorzus.me/)**  
+A dashboard for class schedules, assignments and course management. Built with Next.js, TypeScript and PostgreSQL. Source private.
+
+**[JARVIS ↗](https://github.com/VORZUS/Inteligencia-Artificial)**  
+A Python assistant exploring desktop automation and conversational workflows. Public source.
+
+**[The Last Exam ↗](https://vorzus.github.io/portafolio/#projects)** · In development  
+A first-person university horror game combining stealth and puzzles, built with Java and JavaFX.
+
+## What I build with
+
+`Java` · `JavaFX` · `Python` · `TypeScript` · `React` · `Next.js` · `PostgreSQL` · `Git` · `Linux`
