@@ -17,6 +17,9 @@
 
 ## Selected work
 
+**[iRoute Challenge ↗](./proyectos/iroute-challenge.md)**  
+A CSV transaction review and reprocessing prototype built for the 2026 UPS Development Hackathon.
+
 **[Campus Inteligente ↗](./proyectos/campus-inteligente.md)**  
 A dashboard for class schedules, assignments and course management. Built with Next.js, TypeScript and PostgreSQL. Source private.
 
