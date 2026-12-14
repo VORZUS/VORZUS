@@ -17,11 +17,11 @@
 
 ## Selected work
 
-**[Campus Inteligente ↗](https://vorzus.me/)**  
+**[Campus Inteligente ↗](./proyectos/campus-inteligente.md)**  
 A dashboard for class schedules, assignments and course management. Built with Next.js, TypeScript and PostgreSQL. Source private.
 
 **[JARVIS ↗](https://github.com/VORZUS/Inteligencia-Artificial)**  
-A Python assistant exploring desktop automation and conversational workflows. Public source.
+An early Python learning project exploring voice commands and desktop automation on Windows. Public source · development paused.
 
 **[The Last Exam ↗](https://vorzus.github.io/portafolio/#projects)** · In development  
 A first-person university horror game combining stealth and puzzles, built with Java and JavaFX.
