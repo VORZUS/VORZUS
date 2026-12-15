@@ -29,6 +29,19 @@ Cuando el horario, las fechas de entrega y los materiales viven en sitios distin
 Horario de hoy  →  Materia  →  Tareas y recursos
 ```
 
+## Evolución del proyecto: VORZUS AI
+
+Capturas reales de la portada de la versión que hoy está en el repositorio privado de Campus. Compilé y ejecuté la aplicación en un entorno local aislado, sin abrir sesiones ni cargar registros estudiantiles. Esta versión muestra la nueva portada de VORZUS AI; las imágenes no corresponden a los módulos históricos de horario, materias o tareas, ni demuestran respuestas de IA.
+
+![Portada de VORZUS AI en escritorio](./capturas/campus-web.png)
+
+<details>
+<summary>Ver portada en móvil</summary>
+
+![Portada de VORZUS AI en pantalla móvil](./capturas/campus-movil.png)
+
+</details>
+
 ## Qué se comparte
 
 Esta página es la presentación pública. **El código fuente, los datos estudiantiles, las credenciales y las integraciones internas no se publican.**
